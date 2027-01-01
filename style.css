@@ -14,3 +14,7 @@ details{border-top:1px solid var(--line);padding:12px 0}
 details:last-of-type{border-bottom:1px solid var(--line)}
 summary{font-weight:600;cursor:pointer}
 details p{margin:10px 0 0}
+.app-store{margin:24px 0}
+.app-store a{display:inline-block;line-height:0;text-decoration:none}
+.app-store img{display:block;height:48px;width:auto;max-width:100%}
+.site-footer{margin-top:32px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.5}
